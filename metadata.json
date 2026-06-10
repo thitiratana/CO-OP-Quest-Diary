@@ -1,0 +1,6 @@
+{
+  "name": "Co-op Intern Diary & Skill Progression",
+  "description": "A gamified daily work logger and skill progression simulator for cooperative education students, featuring persistent quest logs, XP/level dynamics, real-time skill radar metrics, and report exporters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
